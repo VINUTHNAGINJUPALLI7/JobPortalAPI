@@ -1,0 +1,21 @@
+
+# Virtual Environment
+venv/
+.venv/
+
+# Environment Variables (Important)
+.env
+
+# Python Cache Files
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code Settings
+.vscode/
+
+# Pytest Cache
+.pytest_cache/
+
+# Log Files
+*.log
